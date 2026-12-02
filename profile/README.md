@@ -12,4 +12,4 @@ Criamos o **DocuGen**, a camada de especificação antes do código: uma descri�
 
 Hosted at `https://docugen.dev/api/mcp` (OAuth). Read and edit PRDs and tech specs from Claude, ChatGPT, Cursor and other MCP clients, and get the project's `AGENTS.md`. Setup: [docugen.dev/integrations/mcp](https://docugen.dev/integrations/mcp).
 
-[solvyxalab.com.br](https://solvyxalab.com.br) · contato@solvyxalab.com.br
+[solvyxalab.com.br](https://solvyxalab.com.br) · contato@solvyxa.com
